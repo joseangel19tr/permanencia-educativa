@@ -1,9 +1,3 @@
-# Texto para agregar al README (Sprint 3)
-
-Copiar este bloque al README del repo, en la sección de fuentes de datos.
-No reemplaza el README actual: solo agrega lo de CONEVAL y el modelo.
-
----
 
 ## Fuentes de datos
 
